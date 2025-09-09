@@ -1,0 +1,51 @@
+# Build
+bin/
+obj/
+
+# Usuário / IDE
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+
+# Pacotes NuGet baixados (restaurados no build)
+*.nupkg
+*.snupkg
+packages/
+
+# Configurações locais
+launchSettings.json
+
+# Cache do .NET
+.project
+.project.lock.json
+artifacts/
+.nuget/
+*.dll
+*.exe
+*.db
+*.pdb
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Test results
+TestResult*/
+*.coverage
+*.coveragexml
+
+# Logs
+logs/
